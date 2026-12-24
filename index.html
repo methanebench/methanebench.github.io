@@ -5,11 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MethaneBench</title>
   <meta name="robots" content="noindex">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&amp;display=swap" rel="stylesheet">
+  <link rel="icon" href="images/fetch4-favicon.png">
   <style>
-    :root { --navy: #020C24; --navy-2: #13254D; --aurora: #C8FFB0; --side-text: #C9D4EA; --side-label: #8E9CBD; }
+    /* Palette matches the MethaneBench labeller (bench4.atmos.uw.edu) */
+    :root { --bg: #1c1c1e; --panel: #2c2c2e; --border: #3a3a3c; --accent: #0a84ff; --accent-hover: #409cff; --text: #f2f2f7; --muted: #8e8e93; }
     * { box-sizing: border-box; }
     body {
       margin: 0;
@@ -18,30 +17,52 @@
       align-items: center;
       justify-content: center;
       padding: 24px;
-      background: var(--navy);
-      color: var(--side-text);
-      font-family: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       text-align: center;
     }
-    h1 { margin: 0 0 12px; font-size: clamp(36px, 7vw, 56px); font-weight: 800; color: var(--aurora); }
-    p { margin: 0 0 32px; font-size: 20px; }
+    main {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 40px 48px;
+      max-width: 520px;
+      width: 100%;
+    }
+    h1 { margin: 0 0 12px; font-size: clamp(32px, 6vw, 44px); font-weight: 800; letter-spacing: -0.5px; }
+    p { margin: 0 0 28px; font-size: 18px; color: var(--muted); }
     a.button {
       display: inline-block;
       padding: 12px 24px;
-      border: 1.5px solid var(--aurora);
       border-radius: 8px;
-      color: var(--aurora);
+      background: var(--accent);
+      color: #fff;
       font-weight: 600;
       text-decoration: none;
     }
-    a.button:hover { background: var(--navy-2); color: #FFFFFF; }
+    a.button:hover { background: var(--accent-hover); }
+    .logo-tile {
+      display: inline-block;
+      background: #fff;
+      border-radius: 12px;
+      padding: 12px 18px;
+      margin-bottom: 24px;
+    }
+    .logo-tile img { display: block; width: 180px; height: auto; }
+    .small-link { display: block; margin-top: 24px; font-size: 13px; color: var(--muted); }
+    .small-link:hover { color: var(--text); }
   </style>
 </head>
 <body>
   <main>
+    <a class="logo-tile" href="https://fetch4.github.io/" aria-label="FETCH4 project">
+      <img src="images/fetch4-logo-web.png" alt="FETCH4 logo" width="800" height="492">
+    </a>
     <h1>MethaneBench</h1>
     <p>Under construction. Be online soon!</p>
     <a class="button" href="https://bench4.atmos.uw.edu/">Go to the labeller</a>
+    <a class="small-link" href="https://fetch4.github.io/">FETCH<sub>4</sub> project</a>
   </main>
 </body>
 </html>
